@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One-Link Invoice | Send invoices in 10 seconds</title>
+    <meta name="description" content="Send invoices in 10 seconds. No login. No complex software. Just one link.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6; 
+            color: #1a1a1a;
+            background: #fff;
+        }
+        .container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Hero */
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+            background: linear-gradient(180deg, #f8f9fa 0%, #fff 100%);
+        }
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            letter-spacing: -1px;
+        }
+        .hero h1 span { color: #2563eb; }
+        .hero .subtitle {
+            font-size: 1.25rem;
+            color: #6b7280;
+            max-width: 500px;
+            margin: 0 auto 40px;
+        }
+        
+        /* CTA */
+        .cta-button {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 16px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            text-decoration: none;
+            transition: all 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+        .cta-button:hover { background: #1d4ed8; transform: translateY(-2px); }
+        
+        /* Form */
+        .waitlist-form {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        .waitlist-form input {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid #e5e7eb;
+            border-radius: 8px;
+            font-size: 1rem;
+            margin-bottom: 12px;
+            transition: border-color 0.2s;
+        }
+        .waitlist-form input:focus {
+            outline: none;
+            border-color: #2563eb;
+        }
+        .waitlist-form button { width: 100%; }
+        
+        /* Social Proof */
+        .proof {
+            margin-top: 60px;
+            padding: 40px 0;
+            border-top: 1px solid #e5e7eb;
+        }
+        .proof-stats {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+        .stat { text-align: center; }
+        .stat-number { font-size: 2rem; font-weight: 700; color: #2563eb; }
+        .stat-label { color: #6b7280; font-size: 0.9rem; }
+        
+        /* Problem/Solution */
+        .section { padding: 60px 0; }
+        .section h2 { 
+            text-align: center; 
+            font-size: 2rem; 
+            margin-bottom: 40px; 
+        }
+        
+        .comparison {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        .old-way, .new-way {
+            padding: 30px;
+            border-radius: 12px;
+        }
+        .old-way {
+            background: #fef2f2;
+            border: 2px solid #fecaca;
+        }
+        .new-way {
+            background: #f0fdf4;
+            border: 2px solid #bbf7d0;
+        }
+        .old-way h3, .new-way h3 { margin-bottom: 16px; }
+        .old-way { color: #991b1b; }
+        .new-way { color: #166534; }
+        
+        .check { color: #22c55e; margin-right: 8px; }
+        .cross { color: #ef4444; margin-right: 8px; }
+        
+        /* How It Works */
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+        .step-num {
+            width: 40px;
+            height: 40px;
+            background: #2563eb;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            margin: 0 auto 16px;
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 640px) {
+            .hero h1 { font-size: 2rem; }
+            .comparison, .steps { grid-template-columns: 1fr; }
+            .proof-stats { gap: 30px; }
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <h1>Send Invoices in<br><span>10 Seconds</span></h1>
+            <p class="subtitle">No login. No complex software. Just enter your details once, get a link, send it. Done.</p>
+            
+            <div class="waitlist-form">
+                <form action="https://formspree.io/f/xpwzgvzp" method="POST">
+                    <input type="email" name="email" placeholder="your@email.com" required>
+                    <input type="text" name="name" placeholder="Your name (optional)">
+                    <input type="text" name="role" placeholder="What do you do? (e.g., Freelancer)">
+                    <button type="submit" class="cta-button">Get Early Access</button>
+                </form>
+                <p style="margin-top: 12px; font-size: 0.85rem; color: #6b7280;">
+                    🎉 Free while in beta • No credit card
+                </p>
+            </div>
+            
+            <div class="proof">
+                <div class="proof-stats">
+                    <div class="stat">
+                        <div class="stat-number">10s</div>
+                        <div class="stat-label">to send an invoice</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">accounts needed</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">$0</div>
+                        <div class="stat-label">while in beta</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="section">
+        <div class="container">
+            <h2>The Problem vs. The Solution</h2>
+            <div class="comparison">
+                <div class="old-way">
+                    <h3>❌ The Old Way</h3>
+                    <p>1. Open QuickBooks/Xero/FreshBooks</p>
+                    <p>2. Create new invoice</p>
+                    <p>3. Add client details</p>
+                    <p>4. Add line items</p>
+                    <p>5. Format it right</p>
+                    <p>6. Click send</p>
+                    <p><strong>Time: 5-10 minutes</strong></p>
+                </div>
+                <div class="new-way">
+                    <h3>✅ One-Link Way</h3>
+                    <p><span class="check">✓</span> Enter details once</p>
+                    <p><span class="check">✓</span> Generate link</p>
+                    <p><span class="check">✓</span> Send link</p>
+                    <p><span class="check">✓</span> Client downloads PDF</p>
+                    <p><span class="check">✓</span> Get paid faster</p>
+                    <p><strong>Time: 10 seconds</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="section" style="background: #f8f9fa;">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <h3>Save Your Details</h3>
+                    <p>Enter your name, business, bank details once. We store them securely.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <h3>Create Invoice</h3>
+                    <p>Type client name + amount. That's it. We generate a beautiful PDF.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <h3>Send Link</h3>
+                    <p>Get a shareable link. Send via WhatsApp, email, Slack. Done.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="section">
+        <div class="container" style="text-align: center;">
+            <h2>Ready to speed up invoicing?</h2>
+            <p style="margin-bottom: 30px; color: #6b7280;">Join the waitlist and get early access.</p>
+            <a href="#hero" class="cta-button">Join Waitlist</a>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <p>© 2026 One-Link Invoice. Built for freelancers, by a freelancer.</p>
+        </div>
+    </footer>
+</body>
+</html>
